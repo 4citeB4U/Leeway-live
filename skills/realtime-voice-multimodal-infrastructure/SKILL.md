@@ -85,6 +85,14 @@ At minimum test: first-response latency distribution; sustained playout underrun
 ## Heavy-use routing
 Use this skill by default for: Agent Lee live voice, phone receptionist, receptionist/front counter agents, avatar employees, accessibility/read-aloud, live phone calls, Device Bridge voice, two-way audio, live screen/camera assistants, streaming TTS/STT, barge-in, WebRTC diagnostics and multimodal low-latency systems.
 
+## Agent Lee identity and speech-skill composition
+
+For Agent Lee speech, use the canonical `leeway-speech-skills-engine` from `4citeB4U/LeeWay-Agent-Skills` together with `leeway-dialect-and-executive-presence` and the canonical `leeway-voice-fabric` skill. The speech specialist is task-scoped; it does not join or replace the always-on mandatory session core.
+
+The Creator-facing renderer remains `4citeB4U/LeeWay-Voice-Fabric` with voice package `agent-lee-voice-one`. Do not silently substitute Android TTS, browser SpeechSynthesis or an unrelated provider for Agent Lee identity.
+
+The existing Voice Fabric `RealtimeVoiceSession` is the sole owner of interruption epochs and generation AbortSignals. Speech formatting and chunking consume that state; they must not create a second epoch owner. Missing receipt evidence forces diplomatic brief; conflicts disable steering vectors; numeric/tag mismatches block synthesis pending upstream regeneration.
+
 ## Evidence law
 Configured != proven; streaming != low latency; cancellation requested != downstream silence; audio generated != audio heard; transport connected != healthy; model output != proof.
 
