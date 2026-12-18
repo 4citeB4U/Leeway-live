@@ -32,6 +32,6 @@ export const PhoneRuntimeContract=Object.freeze({
  speechDelivery:{modes:["diplomatic_brief","chief_of_staff_cadence","storyteller_dispatch"],receiptGuardRequired:true,protectedTokenIntegrityRequired:true,epochAuthority:"RealtimeVoiceSession",abortSignalAuthority:"RealtimeVoiceSession",speakerEmbeddingDefault:"DISABLED",profile:"LeeWay-Voice-Fabric/runtime/agent-lee-speech-profile.v1.json"},
  vision:{native:"CameraX/Gemma 3n",browserDiagnostic:"getUserMedia"},
  skills:["moe-skill-master","leeway-dialect-and-executive-presence","leeway-human-conversation","leeway-voice-fabric","leeway-speech-skills-engine","frontier-voice-architecture-selector","acoustic-coprocessor-fabric","realtime-voice-multimodal-infrastructure"],
- skillManifest:{repository:"4citeB4U/LeeWay-Agent-Skills",revision:"2488c213e5d92fbe288c7238b09a0207d7d497da",skillCount:509,mandatoryCoreAlwaysOn:true,speechSpecialistActivation:"ON_SPOKEN_OUTPUT"},
+ skillManifest:{repository:"4citeB4U/LeeWay-Agent-Skills",revision:"d80da6bf6e00a6e410e42d00e741acda08fea074",skillCount:509,mandatoryCoreAlwaysOn:true,speechSpecialistActivation:"ON_SPOKEN_OUTPUT"},
  evidenceLaw:"configured != executed; executed != verified"
 });
